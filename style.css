@@ -1,0 +1,103 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+    background-image: url('https://www.burohappold.com/wp-content/uploads/2020/04/social-distancing_gettystock.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.header {
+    background-color:palegoldenrod;
+    padding:10px;
+    display: flex;
+    font-size: 20px;
+    font-style: italic;
+}
+ 
+
+.header img {
+    width: 36px;
+    height: 36px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 100px;
+}
+
+.content {
+    margin-top: 30px;
+
+}
+
+h1{
+    font-size: 54px;
+    margin-left: 35px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#pg1{
+    font-size: 18px;
+}
+
+#pg2{
+    font-size: 18px;
+}
+
+p{
+    font-size: 24px;
+    font-family: sans-serif;
+    margin-left: 30px;
+    margin-right: 30px;
+    padding: 10px;
+    border: dashed;
+    background-color: rgba(175, 238, 238, 0.7);
+}
+h5{
+    margin-left: 600px;
+}
+
+.content2{
+    margin-top: 30px;
+    margin-right: 500px;
+}
+.content2-flex{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+#uno{
+    position: absolute;
+    top: 145px;
+    right: 50px;
+    width: 445px;
+    height: 425px;
+    margin-left: 0;
+    border: dashed;
+}
+
+.content3{
+    margin-top: 30px;
+    margin-right: 500px;
+}
+
+#dos{
+    height: 645px;
+    length: 775px;
+}
+
+
+
+
+  display: flex;
+  
